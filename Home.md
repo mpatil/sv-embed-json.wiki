@@ -6,9 +6,9 @@ JSON embedded in SystemVerilog
 
 ## Introduction
 
-JSON allows representation of data as lists and dictionaries and can be directly mapped to SystemVerilog data structures. Giving the data semantic meaning is upto the user.
+JSON allows representation of data as lists and dictionaries and can be directly mapped to SystemVerilog data structures. Giving semantic meaning to the data is upto the user. It can represent configuration, packets, or even sequence scheduling.
 
-The JSON parsing library is implemented in SystemVerilog but is generated from the grammar specification of JSON. It can represent configuration, packets, or even sequence scheduling.
+The JSON parsing library is implemented in SystemVerilog but is generated from the grammar specification of JSON. 
 
 ## Reference
 
@@ -41,9 +41,10 @@ The following are some usage examples:
 
     parse_tree = psJSON(json_str);
 
-    if (parse_tree)
+    if (parse_tree) begin
       i.interpret(parse_tree);
       val = i.get_json_val();
+    end
 ```
 
 ### Compile flow
