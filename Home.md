@@ -26,14 +26,12 @@ The json object is held in the `Val_` type.
 
 ### JSON library usage
 
-The following are some usage examples:
-
 ```
     import json_pkg::*;
 
     JSON parse_tree;
     Interp i = new();
-    Val_ val = new();
+    Val_ val;
 
     string json_str = "{ \"a\" : [ 1, 2, \"array_added_text\" ],\n \"f\" : false, \"i\" : 123, \"n\" : null,\n \"o\" : { \"2\" : 2, \"3\" : 3,\n \"inner_obj\" : { \"auth\" : \"zcr\", \"grade\" : 5 } }\n , \"s\" : \"abc\", \"t\" : true }          \n";
 
