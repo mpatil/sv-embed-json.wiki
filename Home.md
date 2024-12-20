@@ -4,7 +4,7 @@ JSON embedded in SystemVerilog
 
 ## Introduction
 
-JSON allows representation of data as lists and dictionaries and can be directly mapped to SystemVerilog data structures. Giving semantic meaning to the data is upto the user. It can represent configuration, packets, or even sequence scheduling.
+JSON allows representation of data as lists and dictionaries -- data structures that can be directly mapped to SystemVerilog. Giving a semantic meaning to the data is upto the user. It can represent configuration, packets, or even sequence scheduling.
 
 The JSON parsing library is implemented in SystemVerilog but is generated from the grammar specification of JSON. 
 
@@ -12,7 +12,6 @@ The JSON parsing library is implemented in SystemVerilog but is generated from t
 
 1. [ECMA-404](https://www.ecma-international.org/publications/files/ECMA-ST/ECMA-404.pdf)
 1. [RFC-8259](https://www.rfc-editor.org/rfc/rfc8259.txt)
-1. [json-tutorial](https://github.com/miloyip/json-tutorial)
 1. IEEE1800-IEEE Standard for SystemVerilog
 
 ## Development
