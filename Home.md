@@ -1,5 +1,3 @@
-#SVEmbedJSON
-
 ![](https://img.shields.io/badge/license-MIT-green)
 
 JSON embedded in SystemVerilog
